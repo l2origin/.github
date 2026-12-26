@@ -1,0 +1,7 @@
+{
+  "name": "Go CI",
+  "description": "Runs the shared Go checks on pull requests and on the default branch.",
+  "iconName": "octicon check-circle",
+  "categories": ["Continuous integration", "Go"],
+  "filePatterns": ["^go\\.mod$"]
+}
