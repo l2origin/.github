@@ -1,0 +1,7 @@
+{
+  "name": "Node CI",
+  "description": "Runs the shared Node checks on pull requests and on the default branch.",
+  "iconName": "octicon check-circle",
+  "categories": ["Continuous integration", "JavaScript"],
+  "filePatterns": ["^package\\.json$"]
+}
